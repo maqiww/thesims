@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Antic&family=Lateef:wght@200;300;400;500;600;700;800&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Monomakh&family=Pacifico&family=Quattrocento:wght@400;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Lateef", serif;
+}
+
+header {
+    background-color: #0197EC;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logoimg {
+    width: 20%;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+}
+
+.nava {
+    text-decoration: none;
+    color: black;
+    margin-right: 50px;
+}
+
+main {
+    background-color: #38D6FB;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2% 0;
+}
+
+.banner {
+    border-radius: 37px;
+}
+
+.conteiner {
+    display: flex;
+    padding: 2%;
+    align-items: center;
+    justify-content: center;
+}
+
+h2 {
+    font-size: 40px;
+}
+
+button {
+    background-color: #09B800;
+    color: white;
+    font-size: 25px;
+    border: none;
+    border-radius: 15px;
+    padding: 20px 25px;
+}
+
+footer {
+    background-color: #9FECFE;
+    padding: 1%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+h6 {
+    font-size: 18px;
+}
+
+.logof {
+    display: flex;
+    align-items: center;
+}
+
+.logofimg {
+    width: 10%;
+
+}
+
+.iconimg {
+    width: 64px;
+}
+
+.iconsa {
+    text-decoration: none;
+}
+
+.buttona {
+    color:white;
+    text-decoration: none;
+}
